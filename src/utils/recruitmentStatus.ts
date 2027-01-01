@@ -121,3 +121,15 @@ export function recruitBlockMessage(
     time: formatResetTime(status.resetsAt),
   });
 }
+
+/**
+ * Recruit button target on a player's profile. Signed-out visitors get the
+ * external flow (citizens, no account needed); players get the internal one.
+ */
+export function profileRecruitHref(
+  recruitLink: string,
+  signedIn: boolean,
+): string {
+  const path = `/recruit/${encodeURIComponent(recruitLink)}`;
+  return signedIn ? `${path}?mode=internal` : path;
+}

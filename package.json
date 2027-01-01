@@ -1,6 +1,6 @@
 {
   "name": "openthrone",
-  "version": "0.14.2",
+  "version": "0.14.4",
   "scripts": {
     "dev": "bun run src/server/index.ts",
     "era-reset-worker": "bun scripts/run-era-reset-worker.ts",

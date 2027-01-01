@@ -4,6 +4,12 @@ OpenThrone follows [Semantic Versioning](https://semver.org/) on the 0.x line:
 each production release raises the minor version and hotfixes raise the patch
 version. Alpha builds carry the next version with an `-alpha` suffix.
 
+## v0.14.4 — Final Community Edition
+
+- Profile recruitment now opens the public link for visitors and keeps signed-in players on the internal path. This includes the v0.14.3 recruitment fix.
+- Downloaded source archives can display the development footer without Git metadata.
+- Added a standalone setup guide and marked this edition as unmaintained.
+
 ## v0.14.2 (2026-11-14)
 
 ### Fixed

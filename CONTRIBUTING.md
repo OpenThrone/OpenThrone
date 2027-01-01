@@ -1,6 +1,6 @@
 # Contributing to OpenThrone
 
-Use the repository's issue tracker to report bugs or discuss enhancements. Include reproduction steps, expected and actual behavior, and relevant logs with secrets removed.
+This repository is read-only. To continue development, fork it and set up your own issue tracker. The workflow below is preserved for historical reference.
 
 ## Development workflow
 

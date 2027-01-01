@@ -52,7 +52,10 @@ import {
 import { logDebug, logError } from '@/utils/logger';
 import { canMessage } from '@/utils/messagingAccess';
 import { toLocale } from '@/utils/numberFormatting';
-import { recruitBlockMessage } from '@/utils/recruitmentStatus';
+import {
+  profileRecruitHref,
+  recruitBlockMessage,
+} from '@/utils/recruitmentStatus';
 import { serverSideTranslations } from '@/utils/serverTranslations';
 import { serializeDates } from '@/utils/utilities';
 
@@ -685,7 +688,7 @@ const Index = ({
             <div className={actionClasses.list}>
               <Button
                 component={Link}
-                href={`/recruit/${profile?.recruitingLink}?mode=internal`}
+                href={profileRecruitHref(profile?.recruitingLink ?? '', !!user)}
                 classNames={actionClassNames}
                 leftSection={<RpgAwesomeIcon icon="double-team" />}
                 style={{
@@ -820,7 +823,10 @@ const Index = ({
               ) : (
                 <Button
                   component={Link}
-                  href={`/recruit/${profile?.recruitingLink}?mode=internal`}
+                  href={profileRecruitHref(
+                    profile?.recruitingLink ?? '',
+                    !!user,
+                  )}
                   classNames={actionClassNames}
                   leftSection={<RpgAwesomeIcon icon="double-team" />}
                 >

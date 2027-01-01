@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'bun:test';
 
 import {
+  profileRecruitHref,
   recruitBlockMessage,
   recruitmentBlockFor,
   type RecruitmentStatus,
@@ -95,6 +96,20 @@ describe('shouldSubmitRecruitAgain (playtest #339)', () => {
     expect(shouldSubmitRecruitAgain({ ...ready, pending: false })).toBe(false);
     expect(shouldSubmitRecruitAgain({ ...ready, submitting: true })).toBe(
       false,
+    );
+  });
+});
+
+describe('profileRecruitHref', () => {
+  it('sends signed-out visitors to the external flow', () => {
+    expect(profileRecruitHref('c4ca4238a0b9', false)).toBe(
+      '/recruit/c4ca4238a0b9',
+    );
+  });
+
+  it('keeps players on the internal flow', () => {
+    expect(profileRecruitHref('c4ca4238a0b9', true)).toBe(
+      '/recruit/c4ca4238a0b9?mode=internal',
     );
   });
 });

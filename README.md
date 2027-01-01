@@ -1,4 +1,8 @@
-# OpenThrone
+# OpenThrone — Final Community Edition
+
+**Archived at v0.14.4.** This is the final public source release. Development of [OpenThrone](https://openthrone.dev) continues privately. You can fork, modify and run this edition under the [MIT license](LICENSE). This repository no longer accepts issues or pull requests and will receive no maintenance or security updates.
+
+Start with [the standalone setup](STANDALONE.md). Review the code and dependencies before exposing a fork to the internet. Historical deployment, issue tracker and branch references describe the original project. Replace links, service settings, operator information and policies with your own before hosting.
 
 OpenThrone is a text-based MMORPG inspired by DarkThrone. It is not affiliated with the original DarkThrone project. This codebase grew out of the [Dark Curse project](https://github.com/MattGibney/DarkCurse) and uses Next.js Pages Router, React, TypeScript, Mantine, PostgreSQL/Prisma, and Socket.IO.
 
@@ -72,7 +76,7 @@ relaxed by the seed.
 - [Contributing](CONTRIBUTING.md): workflow and verification.
 - [AGENTS.md](AGENTS.md): authoritative repository instructions for coding agents.
 
-Report bugs and propose changes through the repository's issue tracker. Discord: https://discord.gg/j9NYxmBCjA.
+For a fork, report problems to its operator. The original project cannot provide support for independently hosted games.
 
 ## License
 

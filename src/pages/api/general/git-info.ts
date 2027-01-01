@@ -1,4 +1,5 @@
 import { execSync } from 'child_process';
+import { existsSync } from 'fs';
 
 import { withApiGuard } from '@/middleware/apiGuard';
 
@@ -10,6 +11,15 @@ const guardedHandler = withApiGuard({
 function handler(_req, res) {
   if (process.env.NODE_ENV !== 'development') {
     return res.status(404).json({ error: 'Not found' });
+  }
+
+  // A downloaded source archive has no Git metadata.
+  if (!existsSync('.git')) {
+    return res.status(200).json({
+      latestCommit: 'archive',
+      latestCommitMessage: '',
+      pendingChanges: '',
+    });
   }
 
   try {

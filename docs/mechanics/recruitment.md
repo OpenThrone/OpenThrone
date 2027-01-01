@@ -10,7 +10,7 @@ The "recruiter" in the code is the player who receives the reward. The link owne
 
 ### Recruit links
 
-Every player has a recruit link. `/recruit/<link>` opens the external path by default. Adding `?mode=internal` opens the signed-in path (the Recruit button on a player profile does this). No referral or advisor recruiting path exists in the recruit services or API.
+Every player has a recruit link. `/recruit/<link>` opens the external path by default. Adding `?mode=internal` opens the signed-in path (the profile button adds this only for signed-in players and uses the public link for everyone else). No referral or advisor recruiting path exists in the recruit services or API.
 
 ### Signed-in recruiting (internal)
 
